@@ -1,0 +1,4 @@
+Amount of pasteurized: 800
+Amount of raw: 115
+Organics over 41% moisture: 26
+Most common animal: Cow
